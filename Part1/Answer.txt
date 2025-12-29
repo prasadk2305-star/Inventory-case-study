@@ -1,0 +1,24 @@
+PART 1: Code Review & Debugging
+
+Original Issues
+
+Issue 1: No validation of request data Code assumes all required fields are present.
+Impact: Missing fields cause runtime errors or corrupt data.
+
+Issue 2: There is no check to make sure the SKU is unique before saving the product.
+Impact: Duplicate SKUs can break product identification, reporting, and order processing.
+
+Issue 3: Incorrect product–warehouse relationship Product directly linked to one warehouse.
+Impact: Cannot track same product in multiple warehouses.
+
+Issue 4: Multiple database commits Product and inventory committed separately.
+Impact: Partial commits may leave product without inventory.
+
+Issue 5: Price precision risk Price stored without decimal handling.
+Impact: Floating-point issues may cause incorrect billing.
+
+Issue 6: Inventory quantity not validated Initial quantity can be negative or missing.
+Impact: Negative stock leads to invalid inventory data.
+
+Issue 7: No error handling / rollback DB errors not handled.
+Impact: Partial writes leave inconsistent database records.

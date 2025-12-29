@@ -1,0 +1,19 @@
+Identify Gaps (Questions for Product Team)
+
+    Is SKU uniqueness global or per company?
+    Can products belong to multiple companies?
+    Can a product have multiple suppliers?
+    What qualifies as “recent sales activity”?
+    Are negative inventory levels allowed?
+    Can bundles contain other bundles?
+    Should inventory reservations be tracked?
+    Do we need warehouse-specific thresholds?
+
+Assumptions Made
+
+    One warehouse belongs to one company.
+    Products are owned by a company but SKU is globally unique.
+    Inventory quantities stored per warehouse.
+    Supplier relationships are company-specific.
+    Recent sales = orders in last 30 days.
+    Low-stock threshold stored in inventory for simplicity.
